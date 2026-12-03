@@ -1,0 +1,522 @@
+{
+  "year": 2026,
+  "month": 12,
+  "source": "Tokat Gençlik ve Spor İl Müdürlüğü, kullanıcı tarafından sağlanan Aralık 2026 pano fotoğrafları",
+  "sharedBreakfast": [
+    "Siyah / Yeşil zeytin",
+    "Çeyrek ekmek",
+    "500 ml su",
+    "Çay / Bitki çayı"
+  ],
+  "sharedDinner": [
+    "Çeyrek ekmek",
+    "500 ml su"
+  ],
+  "days": [
+    {
+      "day": 1,
+      "breakfast": [
+        "Kaşarlı omlet",
+        "Sosis kızartma",
+        "Poğaça",
+        "Beyaz peynir"
+      ],
+      "dinner": [
+        "Bacaklı / Tarhana çorba",
+        "Tavuk külbastı + şehriye salatası",
+        "Fırında beşamel soslu karnabahar",
+        "Salçalı spagetti",
+        "Rus salatası"
+      ]
+    },
+    {
+      "day": 2,
+      "breakfast": [
+        "Haşlanmış yumurta",
+        "Patates kavurması",
+        "Simit",
+        "Krem peyniri"
+      ],
+      "dinner": [
+        "Mercimek / Terbiyeli tavuk çorba",
+        "Etsiz kuru fasulye",
+        "Etsiz güveç",
+        "Pirinç pilavı",
+        "Cevizli baklava",
+        "Kuru cacık"
+      ]
+    },
+    {
+      "day": 3,
+      "breakfast": [
+        "Sucuklu omlet",
+        "Mevsim sebzeleri söğüş",
+        "Çikolatalı milföy börek",
+        "Kaşar peyniri"
+      ],
+      "dinner": [
+        "Tel şehriye / Yayla çorba",
+        "Hasanpaşa köfte",
+        "Karışık kızartma",
+        "Soslu makarna",
+        "Havuçlu mor lahana salatası"
+      ]
+    },
+    {
+      "day": 4,
+      "breakfast": [
+        "Haşlanmış yumurta",
+        "Patates kızartması",
+        "Karışık pizza",
+        "Beyaz peynir"
+      ],
+      "dinner": [
+        "Ezogelin / Toyga çorba",
+        "Tavuk çökertme",
+        "Sebzeli mantar sote",
+        "Bulgur pilavı",
+        "Kış salatası"
+      ]
+    },
+    {
+      "day": 5,
+      "breakfast": [
+        "Peynirli omlet",
+        "Karışık kızartma",
+        "Pişi + domates-salatalık",
+        "Labne peyniri"
+      ],
+      "dinner": [
+        "Mantar / Tarhana çorba",
+        "Tavuk fajita + püre",
+        "Et fajita + püre",
+        "Taze fasulye",
+        "Pirinç pilavı",
+        "Yoğurtlu erişte salatası"
+      ]
+    },
+    {
+      "day": 6,
+      "breakfast": [
+        "Haşlanmış yumurta",
+        "Menemen",
+        "Peynirli börek",
+        "Kaşar peyniri"
+      ],
+      "dinner": [
+        "Mercimek / Tutmaç çorba",
+        "Tavuk kanat-incik + söğüş",
+        "Ispanak graten",
+        "Makarna",
+        "Browni"
+      ]
+    },
+    {
+      "day": 7,
+      "breakfast": [
+        "Sade omlet",
+        "Patates salatası",
+        "Zeytinli / Peynirli açma",
+        "Beyaz peynir"
+      ],
+      "dinner": [
+        "Şehriye / Mısır çorba",
+        "Püreli kebap",
+        "Püreli tavuk kebap",
+        "Kabak sote",
+        "Meyhane pilavı",
+        "Yoğurt",
+        "Çiğ köfte"
+      ]
+    },
+    {
+      "day": 8,
+      "breakfast": [
+        "Haşlanmış yumurta",
+        "Mevsim sebzeleri söğüş",
+        "Pişi + bal",
+        "Labne peyniri"
+      ],
+      "dinner": [
+        "Ezogelin / Bacaklı çorba",
+        "Tavuk döner + çoban salata",
+        "Patates yemeği",
+        "Pirinç pilavı",
+        "Ayran"
+      ]
+    },
+    {
+      "day": 9,
+      "breakfast": [
+        "Menemen",
+        "Patates kızartması",
+        "Çikolatalı milföy börek",
+        "Beyaz peynir"
+      ],
+      "dinner": [
+        "Tarhana / Yayla çorba",
+        "Et tantuni (ekmek arası)",
+        "Tavuk tantuni (ekmek arası)",
+        "Karnabahar kızartması + yoğurt",
+        "Soslu spagetti",
+        "Sütlaç"
+      ]
+    },
+    {
+      "day": 10,
+      "breakfast": [
+        "Haşlanmış yumurta",
+        "Salçalı sosis",
+        "Sade poğaça",
+        "Kaşar peyniri"
+      ],
+      "dinner": [
+        "Mantar / Mercimek çorba",
+        "Tavuk şinitzel + püre",
+        "Biber dolması",
+        "Mantı",
+        "Şehriye salatası"
+      ]
+    },
+    {
+      "day": 11,
+      "breakfast": [
+        "Kaşarlı omlet",
+        "Patates salatası",
+        "Simit",
+        "Beyaz peynir"
+      ],
+      "dinner": [
+        "Tutmaç / Domates çorba",
+        "Köfteli İskender",
+        "Taze fasulye",
+        "Bulgur pilavı",
+        "Ayran"
+      ]
+    },
+    {
+      "day": 12,
+      "breakfast": [
+        "Haşlanmış yumurta",
+        "Biber kızartması + sos",
+        "Peynirli / Patatesli börek",
+        "Krem peyniri"
+      ],
+      "dinner": [
+        "Ezogelin / Havuç çorba",
+        "Piliç roti + elma dilim patates",
+        "Sebze graten",
+        "Soslu makarna",
+        "Mısırlı kış salatası"
+      ]
+    },
+    {
+      "day": 13,
+      "breakfast": [
+        "Sucuklu omlet",
+        "Patates kroket",
+        "Mozaik kek",
+        "Beyaz peynir"
+      ],
+      "dinner": [
+        "Düğün / Yüksük çorba",
+        "Etsiz nohut yemeği",
+        "Etsiz güveç",
+        "Pirinç pilavı",
+        "Şekerpare"
+      ]
+    },
+    {
+      "day": 14,
+      "breakfast": [
+        "Haşlanmış yumurta",
+        "Mevsim sebzeleri söğüş",
+        "Sade poğaça + reçel",
+        "Kaşar peyniri"
+      ],
+      "dinner": [
+        "Mercimek / Bacaklı çorba",
+        "Tavuk tantuni (ekmek arası)",
+        "Karışık kızartma",
+        "Yoğurtlu makarna + sos",
+        "Turşu"
+      ]
+    },
+    {
+      "day": 15,
+      "breakfast": [
+        "Sade omlet",
+        "Patates kızartması",
+        "Çikolatalı milföy börek",
+        "Beyaz peynir"
+      ],
+      "dinner": [
+        "Tarhana / Tutmaç çorba",
+        "Rosto köfte + püre",
+        "İmambayıldı",
+        "Pirinç pilavı",
+        "Yoğurt"
+      ]
+    },
+    {
+      "day": 16,
+      "breakfast": [
+        "Haşlanmış yumurta",
+        "Sosis kızartma",
+        "Simit",
+        "Krem peyniri"
+      ],
+      "dinner": [
+        "Ezogelin / Mantar çorba",
+        "Tavuk buğu kebabı",
+        "Mantar sote",
+        "Soslu makarna",
+        "Kabak tatlısı + tahin + ceviz"
+      ]
+    },
+    {
+      "day": 17,
+      "breakfast": [
+        "Peynirli omlet",
+        "Patates salatası",
+        "Karışık pizza",
+        "Labne peyniri"
+      ],
+      "dinner": [
+        "Terbiyeli tavuk / Yüksük çorba",
+        "Hamburger + ketçap + mayonez",
+        "Beşamel soslu karnabahar",
+        "Patates kızartması",
+        "Ayran"
+      ]
+    },
+    {
+      "day": 18,
+      "breakfast": [
+        "Haşlanmış yumurta",
+        "Karışık kızartma",
+        "Poğaça",
+        "Beyaz peynir"
+      ],
+      "dinner": [
+        "Mercimek / Toyga çorba",
+        "Et döner + söğüş + lavaş",
+        "Mevsim türlü",
+        "Pirinç pilavı",
+        "Ayran"
+      ]
+    },
+    {
+      "day": 19,
+      "breakfast": [
+        "Sucuklu omlet",
+        "Kek",
+        "Peynirli / Ispanaklı börek",
+        "Kaşar peyniri"
+      ],
+      "dinner": [
+        "Şehriye / Yayla çorba",
+        "Tavuk fajita + cips",
+        "Biber dolma",
+        "Soslu spagetti",
+        "Kuru cacık"
+      ]
+    },
+    {
+      "day": 20,
+      "breakfast": [
+        "Haşlanmış yumurta",
+        "Patates kavurması",
+        "Pişi + domates-salatalık",
+        "Beyaz peynir"
+      ],
+      "dinner": [
+        "Bacaklı / Kremalı tavuk çorba",
+        "Etsiz kuru fasulye",
+        "Patlıcan yemeği",
+        "Bulgur pilavı",
+        "Sütlü revani"
+      ]
+    },
+    {
+      "day": 21,
+      "breakfast": [
+        "Kaşarlı omlet",
+        "Salçalı sosis",
+        "Zeytinli / Peynirli açma",
+        "Kaşar peyniri"
+      ],
+      "dinner": [
+        "Ezogelin / Tutmaç çorba",
+        "Kremalı tavuk + Akdeniz salata",
+        "Patatesli kabak mücver",
+        "Tereyağlı makarna",
+        "Bisküvili pasta"
+      ]
+    },
+    {
+      "day": 22,
+      "breakfast": [
+        "Haşlanmış yumurta",
+        "Patates kızartması",
+        "Simit",
+        "Krem peyniri"
+      ],
+      "dinner": [
+        "Tarhana / Yüksük çorba",
+        "Etli sultan kebabı",
+        "Taze fasulye",
+        "Pirinç pilavı",
+        "Ayran"
+      ]
+    },
+    {
+      "day": 23,
+      "breakfast": [
+        "Menemen",
+        "Fırında kaşarlı patates",
+        "Kek",
+        "Beyaz peynir"
+      ],
+      "dinner": [
+        "Mercimek / Toyga çorba",
+        "Tavuklu nohutlu pilav",
+        "Biber-kabak dolma",
+        "Tepsi böreği",
+        "Mısırlı karışık salata"
+      ]
+    },
+    {
+      "day": 24,
+      "breakfast": [
+        "Haşlanmış yumurta + domates-salatalık",
+        "Patates kroket",
+        "Peynirli / Ispanaklı börek",
+        "Kaşar peyniri"
+      ],
+      "dinner": [
+        "Şehriye / Mantar çorba",
+        "Tavuk şiş + köz biber domates",
+        "Adana kebap + köz domates biber",
+        "Fırında beşamel soslu patates",
+        "Meyhane pilavı",
+        "Yoğurt"
+      ]
+    },
+    {
+      "day": 25,
+      "breakfast": [
+        "Sade omlet",
+        "Tepsi kumpir",
+        "Pişi + bal",
+        "Tel peyniri"
+      ],
+      "dinner": [
+        "Ezogelin / Sebze çorba",
+        "Et çökertme",
+        "Etsiz güveç",
+        "Pirinç pilavı",
+        "Havuçlu marul salata"
+      ]
+    },
+    {
+      "day": 26,
+      "breakfast": [
+        "Haşlanmış yumurta",
+        "Mevsim sebzeleri söğüş",
+        "Sade poğaça + bal + tereyağı",
+        "Beyaz peynir"
+      ],
+      "dinner": [
+        "Tarhana / Yayla çorba",
+        "Tavuk külbastı + elma dilim patates",
+        "Ispanak graten",
+        "Soslu spagetti",
+        "Kısır"
+      ]
+    },
+    {
+      "day": 27,
+      "breakfast": [
+        "Peynirli omlet",
+        "Patates salatası",
+        "Çikolatalı milföy börek",
+        "Kaşar peyniri"
+      ],
+      "dinner": [
+        "Kremalı tavuk / Yüksük çorba",
+        "Etsiz kuru fasulye",
+        "Patates yemeği",
+        "Pirinç pilavı",
+        "Kuru cacık",
+        "Tulumba tatlısı"
+      ]
+    },
+    {
+      "day": 28,
+      "breakfast": [
+        "Haşlanmış yumurta",
+        "Sosis kızartma",
+        "Poğaça",
+        "Tel peyniri"
+      ],
+      "dinner": [
+        "Mercimek / Bacaklı çorba",
+        "Hamburger + ketçap + mayonez",
+        "Karnabahar kızartması",
+        "Patates kızartması",
+        "Ayran"
+      ]
+    },
+    {
+      "day": 29,
+      "breakfast": [
+        "Sucuklu omlet",
+        "Patates kavurması",
+        "Pişi + reçel",
+        "Beyaz peynir"
+      ],
+      "dinner": [
+        "Şehriye / Tutmaç çorba",
+        "Terbiyeli et haşlama",
+        "Terbiyeli tavuk baget haşlama",
+        "Taze fasulye",
+        "Nohutlu bulgur pilavı",
+        "Puding",
+        "Turşu"
+      ]
+    },
+    {
+      "day": 30,
+      "breakfast": [
+        "Haşlanmış yumurta",
+        "Domates soslu biber kızartması",
+        "Karışık pizza",
+        "Labne peyniri"
+      ],
+      "dinner": [
+        "Domates / Yayla çorba",
+        "Tavuk şiş + kroket",
+        "Biber dolması",
+        "Soslu makarna",
+        "Çoban salata"
+      ]
+    },
+    {
+      "day": 31,
+      "breakfast": [
+        "Kaşarlı omlet",
+        "Patates kızartması",
+        "Peynirli / Ispanaklı börek",
+        "Beyaz peynir"
+      ],
+      "dinner": [
+        "Ezogelin / Mantar çorba",
+        "Etsiz nohut yemeği",
+        "Mantarlı sebze sote",
+        "Pirinç pilavı",
+        "Cevizli soğuk baklava"
+      ]
+    }
+  ]
+}
